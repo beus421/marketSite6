@@ -70,7 +70,7 @@ const services = [
   <div class="flex-col" style="gap: 48px;">
 
     <!-- Section header -->
-    <div class="flex-col" style="gap: 40px">
+    <div class="flex-col" style="gap: 40px" data-reveal="up">
       <h1 class="heading-2">Services Vigilant Offers</h1>
       <p class="body-regular">
         Our extensive range of security services in the UK is designed to
@@ -82,8 +82,8 @@ const services = [
 
     <!-- Cards grid -->
     <div class="services-grid">
-      {services.map((s) => (
-        <a href={s.url} class="service-card">
+      {services.map((s, i) => (
+        <a href={s.url} class="service-card" data-reveal="up" data-reveal-delay={i * 70}>
 
           <!-- Icon with circular tinted background -->
           <div class="service-icon-wrap">

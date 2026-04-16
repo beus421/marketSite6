@@ -62,6 +62,26 @@ const siteName = "Vigilant Security Services";
     </main>
 
     <Footer />
+
+    <!-- ── Scroll reveal observer (drives all data-reveal elements) ── -->
+    <script>
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            const el = entry.target as HTMLElement;
+            const delay = parseInt(el.dataset.revealDelay ?? '0', 10);
+            setTimeout(() => el.classList.add('is-visible'), delay);
+            io.unobserve(el);
+          });
+        },
+        { threshold: 0.12 }
+      );
+
+      document
+        .querySelectorAll('[data-reveal]')
+        .forEach((el) => io.observe(el));
+    </script>
   </body>
 </html>
 
