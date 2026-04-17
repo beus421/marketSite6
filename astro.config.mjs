@@ -22,5 +22,13 @@ export default defineConfig({
 
   // Strict build output — no trailing slashes in URLs
   trailingSlash: 'never',
+
+  vite: {
+    server: {
+      allowedHosts: [
+        '4825-202-125-147-182.ngrok-free.app',
+      ],
+    },
+  },
 });
 

@@ -17,8 +17,8 @@
 /* --- Design Tokens ---------------------------------------- */
 :root {
   /* Colors — update to match your brand */
-  /* --color-bg: #f4f7ff; */
-  --color-bg: #edf2f4;
+  --color-bg: #f4f7ff;
+  /* --color-bg: #edf2f4; */
   --color-bg-muted: #13131a;
   --color-surface: #1a1a26;
   --color-border: rgba(255, 255, 255, 0.08);
@@ -335,9 +335,15 @@ button {
   will-change: opacity, transform;
 }
 
-[data-reveal="left"]  { transform: translateX(-36px); }
-[data-reveal="right"] { transform: translateX(36px);  }
-[data-reveal="up"]    { transform: translateY(28px);  }
+[data-reveal="left"] {
+  transform: translateX(-36px);
+}
+[data-reveal="right"] {
+  transform: translateX(36px);
+}
+[data-reveal="up"] {
+  transform: translateY(28px);
+}
 
 [data-reveal].is-visible {
   opacity: 1;
@@ -351,4 +357,3 @@ button {
     transition: opacity 400ms ease;
   }
 }
-

@@ -2,66 +2,59 @@
 const services = [
   {
     img: "/service/ticket.svg",
-    title: "Event Security Services",
+    title: "Security Officers",
     description:
       "Professional event security in London, providing crowd control, access management, and SIA-licensed officers for events of all sizes.",
     url: "/services/event-security",
   },
   {
-    img: "/service/wrentch.svg",
-    title: "Construction Site Security",
+    img: "/service/camera.svg",
+    title: "CCTV Monitoring",
     description:
       "Round-the-clock protection for your construction sites, deterring theft, vandalism and unauthorised access across the UK.",
     url: "/services/construction-security",
   },
   {
-    img: "/service/bag.svg",
-    title: "Retail Security Services",
+    img: "/service/key.svg",
+    title: "Keyholding",
     description:
       "Experienced retail security officers who reduce shrinkage, prevent shoplifting, and create a safe shopping environment.",
     url: "/services/retail-security",
   },
   {
     img: "/service/building.svg",
-    title: "Corporate Security",
+    title: "Concierge & Front of House",
     description:
       "Tailored corporate security solutions protecting your people, assets, and premises with professionalism and discretion.",
     url: "/services/corporate-security",
   },
   {
-    img: "/service/public.svg",
-    title: "Public Sector Protection",
+    img: "/service/paw.svg",
+    title: "Support Workers",
     description:
       "Specialist security services for government buildings, hospitals, schools, and other public sector organisations.",
     url: "/services/public-sector",
   },
   {
     img: "/service/house.svg",
-    title: "Care & Housing Security",
+    title: "Estate Management",
     description:
       "Sensitive, respectful security solutions for care homes, sheltered housing, and residential developments.",
     url: "/services/care-housing",
   },
   {
-    img: "/service/paw.svg",
-    title: "Support Workers",
+    img: "/service/wrentch.svg",
+    title: "Technical Services",
     description:
       "Trained lone-worker support and welfare officers ensuring the safety of vulnerable individuals in the community.",
     url: "/services/support-workers",
   },
   {
     img: "/service/camera.svg",
-    title: "Security Cameras",
+    title: "Cleaning Staff",
     description:
       "Supply, installation, and monitoring of CCTV systems integrated with your wider security strategy.",
     url: "/services/security-cameras",
-  },
-  {
-    img: "/service/key.svg",
-    title: "Support Services",
-    description:
-      "Comprehensive facilities support — cleaning, reception, mail room management, grounds maintenance, and more.",
-    url: "/services/support",
   },
 ];
 ---
@@ -70,7 +63,7 @@ const services = [
   <div class="flex-col" style="gap: 48px;">
 
     <!-- Section header -->
-    <div class="flex-col" style="gap: 40px" data-reveal="up">
+    <!-- <div class="flex-col" style="gap: 40px" data-reveal="up">
       <h1 class="heading-2">Services Vigilant Offers</h1>
       <p class="body-regular">
         Our extensive range of security services in the UK is designed to
@@ -78,7 +71,41 @@ const services = [
         delivered by thoroughly vetted, SIA-licensed security officers and
         backed by our commitment to professional excellence
       </p>
+    </div> -->
+
+     <div class="flex-row" style="gap: 52px">
+    <div class="img-container" data-reveal="left">
+      <img
+        class="trust-img"
+        src="/services-info.webp"
+        alt="security cameras image"
+      />
     </div>
+    <div
+      class="flex-col-start"
+      style="gap: 40px; max-width: 550px;"
+      data-reveal="right"
+    >
+      <div class="flex-col-start" style="gap: 16px">
+        <span
+          class="pill-text"
+          style="padding: 8px; color: var(--color-primary)"
+        >
+          Our Expertise
+        </span>
+        <h1 class="heading-2" style="color: var(--primary-text);">
+          What We Do — Our Services
+        </h1>
+        <p
+          class="body-large"
+          style="text-align: left; color: var(--primary-text);"
+        >
+          Our extensive range of security services in the UK is designed to address the unique challenges faced by various sectors. Each service is delivered by thoroughly vetted, SIA-licensed security officers and backed by our commitment to professional excellence 
+        </p>
+      </div>
+     
+    </div>
+  </div>
 
     <!-- Cards grid -->
     <div class="services-grid">
@@ -96,9 +123,9 @@ const services = [
           </div>
 
           <!-- Description -->
-          <p class="body-regular service-desc" style="color: var(--secondary-text); text-align: left;">
+          {/* <p class="body-regular service-desc" style="color: var(--secondary-text); text-align: left;">
             {s.description}
-          </p>
+          </p> */}
 
           <!-- Show more link -->
           <div class="service-link-row">
@@ -118,20 +145,20 @@ const services = [
       ))}
     </div>
 
-    <div class="flex-row">
-        <button class="primary-btn flex-row">
-        <img src="/icons/quick-reply.svg" alt="box icon" />
-        <span> Quick Quote </span>
-      </button>
-    </div>
+    
   </div>
 </div>
 
 <style>
+  .trust-img {
+    width: 518px;
+    height: 524px;
+    border-radius: 8px;
+  }
   /* ── Cards grid — 3-column, wraps on smaller screens ───── */
   .services-grid {
     display: grid;
-    grid-template-columns: repeat(3, 362px);
+    grid-template-columns: repeat(4, 262px);
     gap: 24px;
     justify-content: center;
   }
@@ -141,7 +168,7 @@ const services = [
     display: flex;
     flex-direction: column;
     gap: 16px;
-    min-width: 362px;
+    min-width: 262px;
     border-radius: 24px;
     padding: 24px;           /* 8px outer + 16px inner ≈ comfortable */
     /* background: #ffffff; */
@@ -163,7 +190,7 @@ const services = [
     width: 40px;
     height: 40px;
     border-radius: 50%;
-    background: #2563eb26;
+    background: #eb254dd7;
     display: flex;
     align-items: center;
     justify-content: center;
